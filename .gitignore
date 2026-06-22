@@ -1,0 +1,16 @@
+.agents
+temp
+ztemp
+data/ontology/*
+data/processed/*
+data/prompt/*
+data/raw_chunks/*
+data/summary/*
+venv
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.cache/
+conductor
+.env

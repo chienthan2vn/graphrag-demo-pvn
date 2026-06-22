@@ -1,0 +1,10 @@
+pymupdf4llm
+tiktoken
+python-dotenv
+openai
+requests
+tqdm
+neo4j
+qdrant_client
+streamlit
+pyvis
