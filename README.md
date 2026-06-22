@@ -4,7 +4,7 @@ Hệ thống **GraphRAG (Knowledge Graph + Retrieval-Augmented Generation)** là
 
 ---
 
-## 🎯 Đáp ứng Yêu cầu Dự án (Mentor Requirements)
+## 🎯 Yêu cầu Dự án
 
 Dự án được thiết kế chặt chẽ để bám sát các tiêu chí đánh giá:
 
